@@ -3,7 +3,7 @@ Typically, the only reason you need to UnwrapElement is if you want access to th
 ## Example:
 In the example below, we do not ```UnwrapElement()```. This gives us access to the Dynamo calls on the object (i.e the Wall is wrapped up into a Dynamo thing).
 
-![](dynamoPython/images/wrappedUnwrapped01.JPG)
+![](https://github.com/Amoursol/dynamoPython/blob/master/images/wrappedUnwrapped01.JPG)
 
 ### Wrapped Wall
 
@@ -11,6 +11,6 @@ If we UnwrapElement(wall) then this gives us access to the Revit API calls we ca
 
 ## Unwrapped Wall
 
-![](dynamoPython/images/wrappedUnwrapped02.JPG)
+![](https://github.com/Amoursol/dynamoPython/blob/master/images/wrappedUnwrapped02.JPG)
 
 You can see the variance in the number count and calls themselves.
