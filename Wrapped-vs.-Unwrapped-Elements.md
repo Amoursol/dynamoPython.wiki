@@ -19,6 +19,8 @@ The variance in the number count and calls themselves can be seen.
 
 Shout out to Adam Bear for the following image and code.
 
+![](https://github.com/Amoursol/dynamoPython/images/wrappedUnwrapped03.png)
+
 ```wrapped = dir(IN[0])
 unwrapped = dir(UnwrapElement(IN[0]))
 
