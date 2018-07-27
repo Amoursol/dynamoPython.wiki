@@ -9,7 +9,7 @@ In the example below, we do not ```UnwrapElement()```. This gives us access to t
 
 If we UnwrapElement(wall) then this gives us access to the Revit API calls we can make upon the object (i.e the Wall is unwrapped).
 
-## Unwrapped Wall
+### Unwrapped Wall
 
 ![](https://github.com/Amoursol/dynamoPython/blob/master/images/wrappedUnwrapped02.JPG)
 
