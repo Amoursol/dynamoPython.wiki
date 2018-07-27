@@ -19,7 +19,7 @@ The variance in the number count and calls themselves can be seen.
 
 Shout out to Adam Bear for the following image and code.
 
-`wrapped = dir(IN[0])
+```wrapped = dir(IN[0])
 unwrapped = dir(UnwrapElement(IN[0]))
 
 wrappedonly = []
@@ -44,4 +44,4 @@ for i in wraps : lens.append(len(i))
 nam = 'wrapped', 'wrapped only', 'unwrapped and wrapped', 'unwrapped only', 'unwrapped'
 ven = [ [x, y] for x,y in zip(lens, nam) ]
 
-OUT = ven, [ [x, y] for x,y in zip(ven, wraps) ]`
+OUT = ven, [ [x, y] for x,y in zip(ven, wraps) ]```
